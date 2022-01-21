@@ -10,6 +10,6 @@
 ## **12V DC Motor(X1):**
 >Datasheet:[12V DC Motor](https://www.robotshop.com/media/files/pdf2/011-rb-sol-02.pdf)
 ## **Single Channel 12V Relay(X1):**
->Datasheet:
+>Datasheet:[1 Channel Relay](https://curtocircuito.com.br/datasheet/modulo/rele-1canal.pdf)
 ## **SPDT Switch(X1):**
->Datasheet:
+>Datasheet:[SPDT Switch](https://www.nxp.com/docs/en/data-sheet/SA630.pdf)
