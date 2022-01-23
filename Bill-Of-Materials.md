@@ -7,3 +7,5 @@
 |5|12V DC Motor||1||[12V DC Motor](https://www.robotshop.com/media/files/pdf2/011-rb-sol-02.pdf)|
 |6|Single Channel 12V Relay||1||[1 Channel Relay](https://curtocircuito.com.br/datasheet/modulo/rele-1canal.pdf)|
 |7|SPDT Switch||1||[SPDT Switch](https://www.nxp.com/docs/en/data-sheet/SA630.pdf)|
+
+>### Note: Prices May Vary depending on retail distributor.
