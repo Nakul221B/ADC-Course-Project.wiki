@@ -1,4 +1,4 @@
-# Welcome to our ADC-Course-Project!!
+# Welcome to our ADC Course Project!!
 
  > A project handled by 4 students of the A&R Department(2020-24 Batch) of KLE Technological University.
 
