@@ -1,4 +1,5 @@
-* Estimated Bill of Material: 
+#  Estimated Bill of Material: 
+
 |Sl.no|Component|Unit MRP|Quantity|Total Cost|Datasheet|
 |-----|---------|--------|--------|----------|---------|
 |1|IC No.3906 Transistors(PNP Transistors)||2||[3906 Transistors](https://www.mouser.com/datasheet/2/149/2n3906-285843.pdf)|
