@@ -1,3 +1,4 @@
+* Estimated Bill of Material: 
 |Sl.no|Component|Unit MRP|Quantity|Total Cost|Datasheet|
 |-----|---------|--------|--------|----------|---------|
 |1|IC No.3906 Transistors(PNP Transistors)||2||[3906 Transistors](https://www.mouser.com/datasheet/2/149/2n3906-285843.pdf)|
@@ -8,4 +9,4 @@
 |6|Single Channel 12V Relay||1||[1 Channel Relay](https://curtocircuito.com.br/datasheet/modulo/rele-1canal.pdf)|
 |7|SPDT Switch||1||[SPDT Switch](https://www.nxp.com/docs/en/data-sheet/SA630.pdf)|
 
->### Note: Prices May Vary depending on retail distributor.
+>**Note**: Prices May Vary depending on retail distributor.
